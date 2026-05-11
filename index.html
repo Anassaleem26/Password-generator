@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Password Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pass.css">
+</head>
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <main class="generator-card">
+        <header class="generator-header">
+            <p class="eyebrow">Secure • Fast • Custom</p>
+            <h1>Password Generator</h1>
+            <p class="subtext">Craft unique passwords on demand. Toggle the character sets you trust, pick a length, and ship your security with flair.</p>
+        </header>
+
+        <section class="output-panel">
+            <div id="pass-Box" class="password-display">••••••••••</div>
+            <button id="btn" class="primary-btn">Generate</button>
+        </section>
+
+        <section class="controls">
+            <div class="control-row">
+                <div class="control-meta">
+                    <span>Password length</span>
+                    <span id="char-count" class="badge">12</span>
+                </div>
+                <input type="range" id="total-char" min="4" max="24" value="12" oninput="document.getElementById('char-count').innerText=this.value">
+                <div class="ticks">
+                    <span>4</span>
+                    <span>14</span>
+                    <span>24</span>
+                </div>
+            </div>
+
+            <div class="toggle-grid">
+                <label class="toggle">
+                    <input type="checkbox" id="upper-case" checked>
+                    <span>Uppercase (A-Z)</span>
+                </label>
+                <label class="toggle">
+                    <input type="checkbox" id="lower-case" checked>
+                    <span>Lowercase (a-z)</span>
+                </label>
+                <label class="toggle">
+                    <input type="checkbox" id="number" checked>
+                    <span>Numbers (0-9)</span>
+                </label>
+                <label class="toggle">
+                    <input type="checkbox" id="symbol">
+                    <span>Symbols (!@#)</span>
+                </label>
+            </div>
+        </section>
+
+        <footer>
+            <p class="footnote">Tip: combine at least three sets for stronger entropy.</p>
+        </footer>
+    </main>
+
+    <script src="pass.JS" defer></script>
+</body>
+</html>
+
